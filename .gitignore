@@ -1,0 +1,13 @@
+# Gradle cache and build output
+.gradle/
+build/
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Make
+Makefile
+scripts/*
